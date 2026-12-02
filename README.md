@@ -1,4 +1,4 @@
-## Gavin Mordecai: Manual & White-Box QA Engineer
+## Gavin M: Manual & White-Box QA Engineer
 
 I test software the way it breaks in the field: boundary and negative inputs, regression coverage, and root-cause isolation down to the line. Most of my work spans real-time audio and video tooling, automated regression and API verification, and AI code-hardening, in Python, C++ and Godot.
 
