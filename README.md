@@ -1,5 +1,7 @@
 ## Gavin M: Manual & White-Box QA Engineer
 
+🌐 **Portfolio:** [tune-o-works.com](https://tune-o-works.com/)
+
 I test software the way it breaks in the field: boundary and negative inputs, regression coverage, and root-cause isolation down to the line. Most of my work spans real-time audio and video tooling, automated regression and API verification, and AI code-hardening, in Python, C++ and Godot.
 
 ### Featured: [PR-Sentinel](https://github.com/Tune-0-Matic/pr-sentinel)
